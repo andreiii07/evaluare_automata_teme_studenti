@@ -1,5 +1,5 @@
 # Evaluator automat a temelor trimise de studenti
-Proiect realizat in Python in cadrul orelor de seminar la Introducere in programare, de Lachovici Andrei-Razvan si Bianca.
+Proiect realizat in Python in cadrul orelor de seminar la Introducere in programare.
 
 ## **Instalare**
 
