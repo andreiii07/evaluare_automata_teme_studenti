@@ -16,5 +16,15 @@ makepkg -si
 
 ### Evaluarea automata a codurilor trimise de studenti 
 
-### 
+## TODO
+```
+- de implementat FireJail pentru verificarea codului inainte de a fi rulat 
+- interfata grafica cu Tkinter sau FastAPI
+- de facut cate 3 probleme pentru fiecare categorie in parte
+- meniu cu functii pentru profesor(gen tab-uri)
+- de explicat codul in docs
+- de facut un script pentru instalarea aplicatiei
+```
+
+
 
