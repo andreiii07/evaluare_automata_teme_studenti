@@ -1,0 +1,45 @@
+{
+  "nume": "Maximul a n numere",
+  "enunt": "Pe prima linie se citeste n, pe a doua n numere intregi. Afisati cel mai mare numar.",
+  "mod_io": "stdin_stdout",
+  "limita_timp_secunde": 1.0,
+  "limita_memorie_mb": 64,
+  "comparare": "ignora_spatii_si_randuri_goale_la_final",
+  "teste": [
+    {
+      "nume": "01",
+      "intrare": "01.in",
+      "iesire_asteptata": "01.ok",
+      "punctaj": 20,
+      "descriere": "caz simplu"
+    },
+    {
+      "nume": "02",
+      "intrare": "02.in",
+      "iesire_asteptata": "02.ok",
+      "punctaj": 20,
+      "descriere": "toate numerele negative"
+    },
+    {
+      "nume": "03",
+      "intrare": "03.in",
+      "iesire_asteptata": "03.ok",
+      "punctaj": 20,
+      "descriere": "n = 1"
+    },
+    {
+      "nume": "04",
+      "intrare": "04.in",
+      "iesire_asteptata": "04.ok",
+      "punctaj": 20,
+      "descriere": "toate numerele egale"
+    },
+    {
+      "nume": "05",
+      "intrare": "05.in",
+      "iesire_asteptata": "05.ok",
+      "punctaj": 20,
+      "descriere": "n = 100000, valori mari (test de dimensiune)"
+    }
+  ]
+}

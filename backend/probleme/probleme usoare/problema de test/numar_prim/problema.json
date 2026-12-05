@@ -1,0 +1,45 @@
+{
+  "nume": "Numar prim",
+  "enunt": "Se citeste un numar natural n. Afisati DA daca n este prim, altfel NU.",
+  "mod_io": "stdin_stdout",
+  "limita_timp_secunde": 1.0,
+  "limita_memorie_mb": 64,
+  "comparare": "ignora_spatii_si_randuri_goale_la_final",
+  "teste": [
+    {
+      "nume": "01",
+      "intrare": "01.in",
+      "iesire_asteptata": "01.ok",
+      "punctaj": 20,
+      "descriere": "1 nu este prim"
+    },
+    {
+      "nume": "02",
+      "intrare": "02.in",
+      "iesire_asteptata": "02.ok",
+      "punctaj": 20,
+      "descriere": "cel mai mic numar prim"
+    },
+    {
+      "nume": "03",
+      "intrare": "03.in",
+      "iesire_asteptata": "03.ok",
+      "punctaj": 20,
+      "descriere": "7 * 13, capcana pentru verificari superficiale"
+    },
+    {
+      "nume": "04",
+      "intrare": "04.in",
+      "iesire_asteptata": "04.ok",
+      "punctaj": 20,
+      "descriere": "prim mare (> int/2)"
+    },
+    {
+      "nume": "05",
+      "intrare": "05.in",
+      "iesire_asteptata": "05.ok",
+      "punctaj": 20,
+      "descriere": "prim ~10^12: o bucla pana la n depaseste timpul"
+    }
+  ]
+}

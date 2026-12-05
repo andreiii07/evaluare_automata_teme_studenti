@@ -1,0 +1,47 @@
+{
+  "nume": "Sortare crescatoare",
+  "enunt": "Din fisierul sortare.in se citeste n, apoi n numere intregi. In fisierul sortare.out afisati numerele sortate crescator, separate prin spatiu, pe o singura linie.",
+  "mod_io": "fisiere",
+  "fisier_intrare": "sortare.in",
+  "fisier_iesire": "sortare.out",
+  "limita_timp_secunde": 1.0,
+  "limita_memorie_mb": 64,
+  "comparare": "ignora_spatii_si_randuri_goale_la_final",
+  "teste": [
+    {
+      "nume": "01",
+      "intrare": "01.in",
+      "iesire_asteptata": "01.ok",
+      "punctaj": 20,
+      "descriere": "caz simplu"
+    },
+    {
+      "nume": "02",
+      "intrare": "02.in",
+      "iesire_asteptata": "02.ok",
+      "punctaj": 20,
+      "descriere": "n = 1"
+    },
+    {
+      "nume": "03",
+      "intrare": "03.in",
+      "iesire_asteptata": "03.ok",
+      "punctaj": 20,
+      "descriere": "numere negative si duplicate"
+    },
+    {
+      "nume": "04",
+      "intrare": "04.in",
+      "iesire_asteptata": "04.ok",
+      "punctaj": 20,
+      "descriere": "sir sortat descrescator"
+    },
+    {
+      "nume": "05",
+      "intrare": "05.in",
+      "iesire_asteptata": "05.ok",
+      "punctaj": 20,
+      "descriere": "n = 100000: un algoritm O(n^2) depaseste timpul"
+    }
+  ]
+}
