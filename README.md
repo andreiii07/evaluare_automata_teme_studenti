@@ -23,6 +23,6 @@ makepkg -si
 - de facut cate 3 probleme pentru fiecare categorie in parte
 - meniu cu functii pentru profesor(gen tab-uri)
 - de explicat codul in docs
-- de facut un script pentru instalarea aplicatiei
+- de facut un script pentru instalarea aplicatiei(ala de mai sus e doar de forma)
 ```
 
