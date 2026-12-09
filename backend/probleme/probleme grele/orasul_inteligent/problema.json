@@ -1,0 +1,24 @@
+{
+  "nume": "Orașul inteligent",
+  "enunt": "Într-un graf neorientat cu n noduri și m muchii ponderate, determinați distanța minimă de la nodul 1 la nodul n.",
+  "mod_io": "stdin_stdout",
+  "limita_timp_secunde": 1.0,
+  "limita_memorie_mb": 64,
+  "comparare": "ignora_spatii_si_randuri_goale_la_final",
+  "teste": [
+    {
+      "nume": "01",
+      "intrare": "01.in",
+      "iesire_asteptata": "01.ok",
+      "punctaj": 50,
+      "descriere": "exemplul din enunț (răspunsul corect este 11)"
+    },
+    {
+      "nume": "02",
+      "intrare": "02.in",
+      "iesire_asteptata": "02.ok",
+      "punctaj": 50,
+      "descriere": "n = 1000, m = 5000, graf conex aleator"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "nume": "Magazinul de jucării",
+  "enunt": "Se dau n prețuri și un buget B. Cumpărând în ordine crescătoare a prețurilor, afișați numărul maxim de jucării și suma rămasă.",
+  "mod_io": "stdin_stdout",
+  "limita_timp_secunde": 1.0,
+  "limita_memorie_mb": 64,
+  "comparare": "ignora_spatii_si_randuri_goale_la_final",
+  "teste": [
+    {
+      "nume": "01",
+      "intrare": "01.in",
+      "iesire_asteptata": "01.ok",
+      "punctaj": 50,
+      "descriere": "exemplul din enunț"
+    },
+    {
+      "nume": "02",
+      "intrare": "02.in",
+      "iesire_asteptata": "02.ok",
+      "punctaj": 50,
+      "descriere": "n = 1000, prețuri mari, buget mare (răspuns cu long long)"
+    }
+  ]
+}
